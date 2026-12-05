@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Federica44
-- 👀 I’m interested in music,art and computer science
-- 🌱 I’m currently learning python
+Hi, I’m @Federica44
+I'm a third-year CS student who loves art in all its forms: code, music, painting and photography.
+I’m currently learning C and kinda like losing my head with pointers <3
 
 
 <!---
