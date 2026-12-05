@@ -1,5 +1,4 @@
-Hi, I’m Federica!
-I'm a third-year CS student who loves art in all its forms: code, music, painting and photography.
+Hi, I’m Federica🙃, a third-year CS student who loves art in all its forms: code, music, painting and photography.🎨
 I’m currently learning C and kinda like losing my head with pointers <3
 
 
