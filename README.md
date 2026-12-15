@@ -1,6 +1,4 @@
-Hi, I’m Federica🙃, a third-year CS student who loves art in all its forms: code, music, painting and photography.🎨
-I’m currently learning C and kinda like losing my head with pointers 
-
+Third-year CS student. Passionate about code, music, and visual arts.
 
 <!---
 Federica44/Federica44 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
