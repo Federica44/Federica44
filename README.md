@@ -1,4 +1,4 @@
-Third-year CS student. Passionate about code, music, and visual arts.
+Third-year CS student. Passionate about code, music, and visual arts.🙃
 
 <!---
 Federica44/Federica44 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
